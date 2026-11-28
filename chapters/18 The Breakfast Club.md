@@ -2,21 +2,23 @@
 
 ![a_cinematic_black_and_white_1940s_film_noir_style](./images/a_cinematic_black_and_white_1940s_film_noir_style.png)
 
-It stumbled into the hotel restaurant, having already stopped by the kitchen to pick up an ice pack.  I spotted Peyton Halston-Kensington sitting with Charles Montana, eating breakfast.
+# The Breakfast Club
 
-“Mmmm, coffee, yes, I’d love some,” I said as I stumbled up to them and collapsed in the fourth chair at their table.  They all sat up instantly in interest.
+I stumbled into the hotel restaurant, having already stopped by the kitchen to pick up an ice pack.  I spotted Peyton Halston-Kensington sitting with Charles Montana, eating breakfast.
+
+“Mmmm, coffee, yes, I’d love some,” I said as I stumbled up to them and collapsed in the fourth chair at their table.  They all sat up in interest. “Oh, toast too, if you have any.  It’s been a long night.”
 
 Charles immediately grabbed the empty cup and began pouring from the carafe. “My god, Mr. Chase. What the devil happened to you?”
 
-“Pipe wrench, I suspect.  Memory’s a little foggy.  There was a thug with a machine gun, but he was worthless.”
+“Pipe wrench, I suspect.  Memory’s a little foggy.  There was a thug with a machine gun, but he was worthless. That plumber though, surprisingly nimble.”
 
-“And this was all over the Green Destiny? The authorities should be notified immediately.”
+Charles was agast. “And this was all over the Green Destiny? The authorities should be notified immediately.”
 
-“Now, don’t be hasty, Charles.  This is your daughter’s big day; we certainly don’t want a bunch of policemen crawling around the hotel making everyone nervous.”
+Peyton leaned in. “Now, don’t be hasty, Charles.  This is your daughter’s big day; we certainly don’t want a bunch of policemen crawling around the hotel making everyone nervous.”
 
 “Yes, but if things have turned violent, then maybe your theory that someone is out to steal it does have some weight to it after all.”
 
-“I’m pretty sure it wasn’t personal, Mr. Montana,” I said, still thinking of the $200 I would be out if I didn’t find that necklace in the next nine hours before he went to collect it from the safe. “If anything, it shows how desperate they are to get me out of the way so they can make their move.”
+“I’m pretty sure it wasn’t personal, Mr. Montana,” I said, still thinking of the $200 I would be out if I didn’t find that necklace in the next nine hours before he went to collect it from the safe. “If anything, it shows how desperate they are to get me out of the way so they can make their move. Your sister-in-law was obviously right to suspect a plot of some kind.”  I hated to lie to her like that, but I did have a reputation to uphold.
 
 It was about this time that Weatherby wandered into the restaurant, obviously just arriving and making the morning rounds.  He caught sight of me and immediately made a beeline right for our table. I hastily started to get up.  The less talk of that necklace, the better, and Weatherby was the most likely of the four of us who knew it had already been stolen to slip up and let everyone know.
 
