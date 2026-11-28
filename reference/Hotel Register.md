@@ -6,20 +6,20 @@
 
 **Confirmed** means the manuscript explicitly links the guest to the room. **Inferred** means the room and the guest are linked across scenes. **Unknown** means the room is established but the guest is unidentified.
 
-| Room | Guest or occupant | Status | Evidence |
-| --- | --- | --- | --- |
-| 412 | Darcy Montgomery | Inferred | Reggie takes the unnamed debutante’s luggage in Chapter 4. Chapter 6 identifies the debutante as Darcy. |
-| 504 | Mr. Hu | Confirmed | His trunk arrives ahead of his check-in, with instructions to unpack it. Chapter 2. |
-| 819 | Unknown | Unknown | A room-service dinner arrives already eaten. Chapter 17. |
-| 824 | Mr. Watt | Confirmed | Small suitcase and birdcage. Chapter 2. |
-| 912 | Luk See | Confirmed | His cases have been delivered and his party has already arrived. The other members’ room assignments are unknown. Chapter 2. |
-| 1219 | Mrs. Mei | Confirmed | Large suitcase and hatbox. Chapter 2. |
-| 1225 | Unknown | Unknown | Two large suitcases and a hatbox for a late check-in are entrusted to Sally. Chapter 13. |
-| 1227 | Mr. Yu | Confirmed | Reggie delivered his luggage earlier. Chapter 2. |
-| 1412 | Unknown | Unknown | The occupant calls about missed maid service and requests fresh towels. Chapter 17. |
-| 1414 | Unnamed silent gentleman | Confirmed | Reggie gives the gentleman with the automobile horn the key. Chapter 2. |
-| 1425 | Mr. Noh Wei | Confirmed | Reggie checks the register and gives him the room number. Chapter 2. |
-| 1517 | Edward Berkman | Confirmed | Berkman’s case is sent to the room, where Sally opens it and finds his ventriloquist’s dummy, Doctor Whipple. Chapters 13 and 15. |
+| Room | Guest or occupant        | Status    | Reference                                                                                                                         |
+| ---- | ------------------------ | --------- | --------------------------------------------------------------------------------------------------------------------------------- |
+| 412  | Darcy Montgomery         | Inferred  | Reggie takes the unnamed debutante’s luggage in Chapter 4. Chapter 6 identifies the debutante as Darcy.                           |
+| 504  | Mr. Hu                   | Confirmed | His trunk arrives ahead of his check-in, with instructions to unpack it. Chapter 2.                                               |
+| 819  | Unknown                  | Unknown   | A room-service dinner arrives already eaten. Chapter 17.                                                                          |
+| 824  | Mr. Watt                 | Confirmed | Small suitcase and birdcage. Chapter 2.                                                                                           |
+| 912  | Luk See                  | Confirmed | His cases have been delivered and his party has already arrived. The other members’ room assignments are unknown. Chapter 2.      |
+| 1219 | Mrs. Mei                 | Confirmed | Large suitcase and hatbox. Chapter 2.                                                                                             |
+| 1225 | Unknown                  | Unknown   | Two large suitcases and a hatbox for a late check-in are entrusted to Sally. Chapter 13.                                          |
+| 1227 | Mr. Yu                   | Confirmed | Reggie delivered his luggage earlier. Chapter 2.                                                                                  |
+| 1412 | Unknown                  | Unknown   | The occupant calls about missed maid service and requests fresh towels. Chapter 17.                                               |
+| 1414 | Unnamed silent gentleman | Confirmed | Reggie gives the gentleman with the automobile horn the key. Chapter 2.                                                           |
+| 1425 | Mr. Noh Wei              | Confirmed | Reggie checks the register and gives him the room number. Chapter 2.                                                              |
+| 1517 | Edward Berkman           | Confirmed | Berkman’s case is sent to the room, where Sally opens it and finds his ventriloquist’s dummy, Doctor Whipple. Chapters 13 and 15. |
 
 ## Characters without established room numbers
 
@@ -49,4 +49,3 @@ Additional members of the Tai Po Tong and other debutante families appear withou
 | Ground floor | Weatherby’s office, hotel safe, bell desk, and lobby. |
 | Basement | Storage room used for temporary zombie containment. |
 | Machine Room | Boiler, water softening system, salt/brine storage. |
-
