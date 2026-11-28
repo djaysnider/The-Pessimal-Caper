@@ -1,5 +1,7 @@
 # The Green Destiny
 
+![Noir Elevator and the Emerald Pendant](./images/Noir-Elevator-and-the-Emerald-Pendant.png)
+
 Sally and Clara exited on the 22nd floor and made their way around to a communal seating area in the corner of the floor where the other five Upper Weaver debutantes were sitting and talking as they finished off a box of chocolates of some sort.
 
 “Hey, everybody, look who I bumped into.  This is Darcy Montgomery! Her grandfather is the one who designed this hotel.  Darcy, this is Gladys,  Hilda, Pricilla, Doris and Janette.  We all went to school togther and know each other from the Dran Meadows Country Club.  In fact, we practically grew up together.”
