@@ -44,27 +44,9 @@ Additional members of the Tai Po Tong and other debutante families appear withou
 | 22nd floor | Communal seating area where Sally meets the Upper Weaver debutantes. Chapter 19. |
 | Rooftop | Observatory, accessed from the 24th floor. |
 | 3rd floor | East Asian industrialists’ convention in Chapter 2. Equipment is taken to the third-floor banquet hall in Chapter 18. |
-| 2nd floor | Lost and found. Chapter 17 also describes a banquet hall receiving equipment. |
+| 2nd floor | Lost and found. Originally also where the Chinese Industrialsts banquet was before being moved to 3. May be stray references to 2 |
 | Cobalt Ballroom | Maestro Bellamy’s twenty-piece orchestra and the debutante gala. Chapter 19 places the ballroom on the 24th floor. |
 | Ground floor | Weatherby’s office, hotel safe, bell desk, and lobby. |
 | Basement | Storage room used for temporary zombie containment. |
+| Machine Room | Boiler, water softening system, salt/brine storage. |
 
-## Continuity notes
-
-- **Berkman spelling.** Chapters 13 and 19 use both Berkman and Burkman. Chapter 16 is titled *Edward Berkman*. Chapter 15 also contains a reference to “Berman’s character.”
-- **Banquet hall floor.** Chapter 17 refers to equipment for gentlemen in the second-floor banquet hall. Chapter 18 sends equipment to the third-floor banquet hall. Whether these are the same delivery and group remains unclear.
-- **Room 1225.** The luggage establishes the room number and a late check-in. The guest’s name remains unknown.
-- **Room 912.** Luk See’s party has arrived by his check-in. Chapter 2 assigns room 912 to Luk See and gives no further assignments for his party in that scene.
-- **Montana accommodations.** Sally’s visit to room 1517 and the proposed meeting in Suite 2201 leave her own room number unknown, as is Charles’s.
-
-## Chapter references
-
-- [Chapter 2 — Reggie O’Grady](../chapters/02%20Reggie%20O%27Grady.md)
-- [Chapter 4 — Luk See](../chapters/04%20Luk%20See.md#L11)
-- [Chapter 6 — Debutantes](../chapters/06%20Debutantes.md)
-- [Chapter 13 — The Night Shift](../chapters/13%20The%20Night%20Shift.md)
-- [Chapter 15 — Dr. Whipple](../chapters/15%20Dr.%20Whipple.md)
-- [Chapter 16 — Edward Berkman](../chapters/16%20Edward%20Berkman.md)
-- [Chapter 17 — The Return of the Gunsel](../chapters/17%20Return%20of%20the%20Gunsel.md)
-- [Chapter 18 — The Breakfast Club](../chapters/18%20The%20Breakfast%20Club.md)
-- [Chapter 19 — The Green Destiny](../chapters/19%20The%20Green%20Destiny.md)
