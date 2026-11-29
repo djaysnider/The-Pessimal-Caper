@@ -1,5 +1,7 @@
 # The Third Degree
 
+![21](./images/21.png)
+
 I awoke with what felt like the headlight of a freight train shining directly in my face, preventing me from seeing any detail about where I was. The light was actually painful, I decided, compounded by yet another knot on the back of my head, and I was having a particularly bad morning, or was it afternoon? How much time did I have left to crack this case?  The ball had to be starting soon, if I wasn’t too late already.
 
 I was tied to a chair, arms and legs, tight enough to cut off the circulation. I’ll say this for Pierce: dirty cop, horrible detective, pretty decent boy scout, all things considered.
