@@ -12,11 +12,11 @@ There wasn’t much time, the ball was in just over 24 hours, and I had less tim
 
 “It’s, Jack, actually. Jack Chase. Can you keep your voice down for a minute?”
 
-“Neigho, Pops. I’m slavin’ for fews and two here. IF I GET QUIET, THE MONEY DRIES UP.”
+“NEIGHO, POPS. I’M SLAVIN’ FOR FEWS AND TWO HERE. IF I GET QUIET, THE MONEY DRIES UP.”
 
 I tossed him a quarter, and leaned in. “Yesterday afternoon, you were here in the lobby right?”
 
-“Solid, pops. Had the whole room corner sewed up. Hey now, I know you.”
+“SOLID, POPS. HAD THE WHOLE ROOM CORNER SEWED UP. HEY NOW, I KNOW YOU.”
 
 “Keep your voice down, kid.”
 
@@ -28,51 +28,51 @@ I tossed him a quarter, and leaned in. “Yesterday afternoon, you were here in 
 
 Half the lobby turned to look at us. “Exactly,” I said.
 
-“Come off it, everybody knows you’re the Dick that queen hired.”
+“COME OFF IT, EVERYBODY KNOWS YOU’RE THE DICK THAT QUEEN HIRED.”
 
 “Queen?”
 
-“She’s a real hummer.”
+“SHE’S A REAL HUMMER.”
 
 “She’s not royalty, kid.”
 
-“Nah, she’s in the groove.”
+“NAH, SHE’S IN THE GROOVE.”
 
 “She’s in a groove?”
 
-“You're one square snatcher, Jeff.”
+“YOU'RE ONE SQUARE SNATCHER, JEFF.”
 
 “I've been called worse by better people, so don’t waste your breath. On second thought, that’s not much of a loss either.” I held up the other quarter. “Did you notice anybody paying particular attention to us when we were talking yesterday?”
 
-“Hard to say. Pretty much everybody was lampin’ that fine dinner.”
+“HARD TO SAY. PRETTY MUCH EVERYBODY WAS LAMPIN’ THAT FINE DINNER.”
 
 “It was closer to lunch.” I handed him the quarter, then added, “Speak normal,” before I let go of it.
 
-“There was half a dozen of the hotel staff and a couple of them convention guys over there.” He pointed toward the concierge desk.  Close enough to where we were to be of concern. “Then over by you there was that Beverly Hills DAME. SHE WAS sittin’ across from Slugger Slattery. Then there was that icky cat with the nice front on your left duke.”
+“THERE WAS HALF A DOZEN OF THE HOTEL STAFF AND A COUPLE OF THEM CONVENTION GUYS OVER THERE.” He pointed toward the concierge desk. Close enough to where we were to be of concern. “THEN OVER BY YOU THERE WAS THAT BEVERLY HILLS DAME. SHE WAS SITTIN’ ACROSS FROM SLUGGER SLATTERY. THEN THERE WAS THAT ICKY CAT WITH THE NICE FRONT ON YOUR LEFT DUKE.”
 
 “English, son.”
 
-“Nah, not English. Pretty sure he was a Chinese man.”
+“NAH, NOT ENGLISH. PRETTY SURE HE WAS A CHINESE MAN.”
 
 “Purple suit? Wide-brimmed hat?”
 
-“That’s the cat.”
+“THAT’S THE CAT.”
 
 “Luk See.”
 
-“See what?”
+“SEE WHAT?”
 
 “Nevermind. He’s Japanese. Is that everyone?”
 
-“There was one other guy. Real yard dog in a winkled vine. I think he just jumped into port.”
+“THERE WAS ONE OTHER GUY. REAL YARD DOG IN A WINKLED VINE. I THINK HE JUST JUMPED INTO PORT.”
 
 “He jumped into what?”
 
-“Port. Town. You hep?”
+“PORT. TOWN. YOU HEP?”
 
 “I'm asking the questions, son.”
 
-“Don't blow your wig, Jeff. Cat was salty, see? Had a squeak box and a sky piece like a busted lampshade.”
+“DON'T BLOW YOUR WIG, JEFF. CAT WAS SALTY, SEE? HAD A SQUEAK BOX AND A SKY PIECE LIKE A BUSTED LAMPSHADE.”
 
 By then, I was sure the kid was just leading me on, hoping to get another quarter. The kid did promise to come find me if he heard anything about stolen jewelry. I could only hope he didn’t.
 

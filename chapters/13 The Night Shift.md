@@ -78,7 +78,7 @@ Before I could protest, the wheels in Sally’s head were already clicking away.
 
 “Thinking nothing of it. Where do they go.”
 
-“Well, the suitcases and the hat book go to 1225. The case is Mr. Berkman’s, and it goes to 1517.”
+“Well, the suitcases and the hat book go to 1225. The case is Mr. Burkman’s, and it goes to 1517.”
 
 I instantly recoiled two paces back from the front of that cart. “Jeez, kid, you had that cursed vessel here the whole time and you didn’t warn me?! That’s bad form!”
 

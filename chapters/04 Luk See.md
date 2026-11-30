@@ -236,4 +236,4 @@ Reggie shook his head. “I’m not sure that’s tougher---”
 
 “Aren’t you confusing ninjas---”
 
-“Doubt me all you want, kid, but don’t come sniffling back to me when one of these guys corners you, recites a poem of regret, hands you his business card in some elaborate bowing ceremony, and separates your head from your shoulders while you’re politely reading it back to him. An American gangster would at least apologize and assure you it’s nothing personal. With these guys, everything's personal.”
+“Doubt me all you want, kid, but don’t come sniffling back to me when one of these guys corners you, recites a poem of regret, hands you his business card in some elaborate bowing ceremony, and separates your head from your shoulders while you’re politely reading it back to him. An American gangster would at least apologize and assure you it’s nothing personal. With these guys, everything's personal.”d

@@ -102,7 +102,7 @@ Sally shook it timidly. Did this girl really think she was Darcy? “Uhm, yes. O
 
 “Yeah, come on up. I’ll introduce you to the rest of the girls.”
 
-Forgetting the basement for a moment, Sally followed her back into the elevator.
+Forgetting the basement for a moment, Sally set the flashlight down on a chair next to the elevator doors, tucked Dr. Whimple under her left arm, and followed her Clara into the elevator.
 
 Meanwhile, outside, it had started to rain. I stepped down off the elevator and rounded the corner. Sure enough, standing in the alley, were two saxophone players, zombies of course, enjoying their evening cigarette, barely keeping it dry under the narrow eave. They both looked at me, vacantly, and made no aggressive moves. I sidled up near them, but not too near, still wary of the green glowing goo.
 
@@ -116,7 +116,7 @@ They still said nothing.
 
 The rain had already ruined my cigarette after two drags, and I was getting fed up with the conversation going nowhere. “You guys are a real barrel of laughs. We really need to do this again sometime.” I tossed the butt in the stream of glowing goo, pulled up the collar of my coat, and started off around the corner, cursing the rain the entire time.
 
-The back side of the hotel jutted up against a narrow street, on the other side of which was an office building with a particularly good Italian restaurant on the ground floor that made the best bread. They were closed at that hour, of course, as most sensible businesses were. I made my way past the dumpsters, checking quickly for any sign of a corpse, dead or otherwise, but saw nothing. I was just approaching the west corner of the building when I caught the tell-tale scent. I instantly went on alert, pulling my trusted .45 ACP out of my jacket pocket.
+The back side of the hotel jutted up against a narrow street, on the other side of which was an office building with a particularly good Italian restaurant, Lorenzo’s, on the ground floor that made the best bread. They were closed at that hour, of course, as most sensible businesses were. I made my way past the dumpsters, checking quickly for any sign of a corpse, dead or otherwise, but saw nothing. I was just approaching the west corner of the building when I caught the tell-tale scent. I instantly went on alert, pulling my trusted .45 ACP out of my jacket pocket.
 
 “I’d know that pastrami anywhere, Gunsel. Why don’t you come on out?”
 
@@ -156,4 +156,4 @@ The only problem was, Penny wasn’t leaving. He’d dropped the spent revolver,
 
 Now, I’m no hero, I don’t particularly like Penny, but I did have a soft spot for his old man’s pastrami and would hate for anything to happen that might get me banned from the deli. So, like a sap, I stood there still trying to distract the Zombie, who was more determined than ever to get at Penny. Finally, when he was within striking distance, and Penny was still fixated on getting the magazine snapped into place, I had to move in.
 
-I awoke an hour later, face down in a puddle, with a knot on my head where the wrench hit me. There was no sign of either Penny or the plumber.
+I awoke a few hours later, face down in a puddle, with a knot on my head where the wrench hit me. The sun was coming up. There was no sign of either Penny or the plumber.

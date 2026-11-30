@@ -4,7 +4,7 @@
 
 By mid-afternoon, sitting around watching Weatherby’s office from the lobby, I was getting a bit stir-crazy. East Asian men in expansive suits continued to stream in at a regular pace, each expertly handled and placed by Reggie and Eugene. The tong was definitely up to something. I just hadn't figured out how they fit in with a debutante ball and likely jewel heist, though. Twice Luk See wandered through the lobby, each time giving me his smug self-assured smile and a little salute with the tip of his wide-rimmed fedora. I was certain he knew what was going on, but I couldn't risk dropping my guard on Weatherby's door.
 
-Around noon, a boisterous man in an equally boisterous suit wandered in and slipped Reggie a fiver. I later learned he was Thurston Goldstien, city water commissioner, and something of a notorious ladies’ man. He was formerly attached to Eliza Softfoot, a noted socialite and tea snob from the Roberts Peak area, but that apparently fell apart months ago during a complex situation during the great blackout.
+Around noon, a boisterous man in an equally boisterous suit wandered in and slipped Reggie a fiver. I later learned he was Thurston Goldstein, city water commissioner, and something of a notorious ladies’ man. He was formerly attached to Eliza Softfoot, a noted socialite and tea snob from the Roberts Peak area, but that apparently fell apart months ago during a complex situation during the great blackout.
 
 “Mr. Goldstein?” Reggie was always careful when interrupting important people. “Mr. Weatherby was hoping he could get you to look into a few matters for us here at the hotel.”
 
@@ -70,7 +70,7 @@ Goldstein’s eyes lit up. “Was she, now?”
 
 “Fine. I’ll have someone here before the dinner rush tonight.”
 
-Reggie held out his hand. Goldstien shook it.
+Reggie held out his hand. Goldstein shook it.
 
 “She's one of the debutante mothers.”
 
@@ -148,7 +148,7 @@ To his credit, Pierce actually stopped to think about this for a moment. “For 
 
 His eyes suddenly lit up. “Wait. Would you say I was discreet?”
 
-I thought for a moment. “Well, you were certainly low-key. You didn’t make a ruckus or destroy anything. No one was injured. Yes, I’d say you were quite discreet.” \
+I thought for a moment. “Well, you were certainly low-key. You didn’t make a ruckus or destroy anything. No one was injured. Yes, I’d say you were quite discreet.”
 
 He suddenly seemed quite pleased with the situation. “Okay, Chase, read your paper. Don’t let me catch you trying to solve any crimes around here, though.”
 
@@ -232,7 +232,7 @@ I stammered for a moment. “A lot of plastic is really quite valuable. As a pol
 
 “Oh, my god!”
 
-Disheartened, I began running scenarios in my head. \
+Disheartened, I began running scenarios in my head.
 
 Reggie, standing in the doorway, covered his gaping jaw with his hand. “How did they get the jewels?”
 
@@ -244,10 +244,14 @@ Suddenly, it dawned on me. “Because, like an idiot, I announced exactly how to
 
 “Well, maybe if you tell Miss Halston-Kensington, she’ll give you a partial bonus then.”
 
-“No, kid, the only way we’re going to get out of this is to get Miss Montana’s jewels back. For that I need your help.”
+“No, kid, the only way we’re going to get out of this is to get Miss Montana’s jewels back before anyone knows they’ve been taken. For that I need your help.”
 
-“What do you need, Mr. Chase?”
+“What do you need, Mr. Chase?” Sally asked.
 
-“We can be reasonably certain whoever committed that crime was in the lobby yesterday near your stand when I alerted them to the jewels and gave them the plan. If they were in the lobby and didn’t commit the crime, then maybe they saw someone who took a particular interest in us and my story. For that, we need to go through your register and find everybody who checked in or out during that time.”
+“First off, this stays between the four of us. Don’t let on that we know it’s been stolen. That means not your aunt, not your father.” I turned to Weatherby, “And not your idiot hotel detective. The last thing I need is competition with competing motives working the same case. Are we in agreement?”
+
+Weatherby was starting to visibly sweat. He glanced at the kid's plastic necklace and nodded quickly.
+
+“Good, now we can be reasonably certain whoever committed that crime was in the lobby yesterday near your stand when I alerted them to the jewels and gave them the plan. If they were in the lobby and didn’t commit the crime, then maybe they saw someone who took a particular interest in us and my story. For that, we need to go through your register and find everybody who checked in or out during that time.”
 
 [^fn1]:  Yes, I am aware its not at all funny. It IS word count, however, approximately gag-sized and its action is plot shaped for what will eventually go there.

@@ -2,7 +2,15 @@
 
 ![14](./images/14.png)
 
-“Apparition, eh? What’s that make you, some kind of masked vigilante?”
+Can I just say, here and now, I hate masked vigilantes? What kind of a twisted mind thinks it needs to fight crime by putting on an expensive tuxedo and patrolling the streets at night looking for “evil doers?” I’ve got one nice, hourly rate for your basic 9 AM to 5 PM stuff, and a completely separate scale if you want to cut into my social life with a case that requires “nocturnal surveillance.” When we get into this realm, you’re paying an hourly rate, a premium for the bottle of rye I need to keep in my pocket, and you’d better believe my usual pastrami sandwich from Mészáros is coming delxue with lettuce and tomato.
+
+These lunatics volunteer for that duty, free of charge. Why? Because I’m pretty certain most of them are actually bored millionaire kids working out serious daddy issues. It explains the tailored black suits, expensive leather trench coats and the domino masks, the latter a necessary convention, lest their parents see what they’re actually doing with their trust funds they should be investing in oil or railroads or whatever.
+
+Frankly, aside from being extremely annoying with their catchphrases and trademark maniacal laughs and a car that I couldn’t afford if I saved up proceeds from five years of cases, I’m most annoyed at the fact that they claim to champion the underdog, the downtrodden and victims, while completely failing to notice that some of us downtrodden underdogs are trying to make a living bringing bad guys to justice. Can I tell you the number of times I’ve done a two-night stakeout in a rain-soaked alley on a cold fall evening, trying to discover if a dockside warehouse is actually running a third shift processing fish or an illegal smuggling operation, only to have “Captain Cufflinks” scale a drainpipe, leap across a rooftop, climb in through a skylight, and leave my prime suspects tied to a mailbox outside with a cutsey note pinned to their chest for when the police arrive the next morning to arrest them.
+
+Champion of the downtrodden? That was my job that I’m now not going to get paid for. They get their “fake, but extremely marketable name” in the headlines tomorrow -- very classy for someone who is trying to be anonymous, by the way -- meanwhile, I’m out this months’ rent. Did they even do an investigation? Did they deliver any evidence with those bad guys? Or are they just another tool of capitalism trying to suppress the middle-class workers? I’m beginning to have my suspicious. They all seem to refer to criminals as “a supersitious and cowardly lot.” Maybe they should do a ride-along with me, where startling the average bad guy usually ends up with someone shooting at you, then asking who sent you.
+
+Okay, I was prepared to give this guy the benefit of the doubt. He did just save me from a couple of zombies, at least. “Apparition, eh? What’s that make you, some kind of masked vigilante?”
 
 He made a flourish with his coat and struck a pose as you would find in a comic book. “Defender of the innocent. Friend to those in need. Scourge of evil doers,” he said loudly and with the enunciation of a sportscaster announcing the home team.
 
