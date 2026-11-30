@@ -2,7 +2,7 @@
 
 ## Narration, chronology and frame
 
-**CONFIRMED** — Keep Jack as the **sole first-person narrator**; no switches to third-person or other POVs. He can narrate scenes he was not present for, as a man reconstructing a past case from interviews, deductions, and hearsay. He already tells elaborate stories about prior cases; the whole novel may be one more such account. His authority is that of an opinionated storyteller, not an omniscient camera. He is earnest, not consciously genre-savvy.
+Jack is the **sole first-person narrator** telling the story from two years in the future; no switches to third-person or other POVs. He can narrate scenes he was not present for, as a man reconstructing a past case from interviews, deductions, and hearsay. He already tells elaborate stories about prior cases; the whole novel may be one more such account. His authority is that of an opinionated storyteller, not an omniscient camera. He is earnest, not consciously genre-savvy.
 
 I don't want to switch POV. I don't think it hurts credibility if Jack is narrating scene's he's not in. Half his dialogue is about past cases. Maybe this whole novel is him telling the story of this one to a sidekick on his next case.
 
@@ -56,17 +56,17 @@ Jack's apparently ordinary two-years-ago narration turns out to have been delive
 
 ..
 
-> “Honestly, I don't speak English. I haven't understood a word you've said for the past two hours. What are we going to do about the big dogs going through the produce?!”
+The final line is **spoken in Chinese** by the supposed “sidekick,” who is actually the grocer (or a person at the grocery); 
 
-The final line is **spoken in Chinese** by the supposed “sidekick,” who is actually the grocer (or a person at the grocery; the assistant interpreted the speaker as the grocer, and the user has not separately corrected this). The listener has not understood Jack's two-hour story. The “big dogs” are the werewolves tearing through the produce. This is the final joke and **the last line of the book**; no Jack reaction or explanation afterward.
+> “Honestly, I don't speak English. I haven't understood a word you've said for the past two hours. What are we going to do about the big dogs going through the produce?!”
 
 Avoid an explanatory prologue; reveal the listener and current crisis only in the epilogue; keep the epilogue short; potentially let the grocer attempt to interrupt Jack during the telling. The assistant proposed a banana-peel callback and an interrupted final explanation.
 
 ## Continuity and open decisions checklist
 
 1. **Hotel-only premise vs Act I excursions:** Chapter 1 takes place at Jack's office and Chapter 3 involves shopping in the city. Decide whether “entire action at the hotel” means the bulk of the main case, or whether these scenes should eventually be relocated/reframed.
-2. **Timeline:** The Beauchamp case is tentatively summer 1940, narration roughly 1942. Verify historical references and singer availability when drafting/revising.
-3. **Necklace custody:** When does Luk steal it, where is the fake made, who accesses the jewels, when does Sally know, and when does Jack know?
+2. **Timeline:** The Beauchamp case is tentatively October 1940 specified via a world series game recap on the radio, narration roughly 1942. I will try to verify historical references when drafting/revising to keep it feasable at that level at least.
+3. **Necklace custody:** When does Luk steal it, where is the fake made, who accesses the jewels, when does Sally know, and when does Jack know?  At this point, I'm just going to write it and not try to construct the actual circumstances of the heist 
 4. **Necklace family tree:** Charles's great-great-aunt owns the famous piece; Charles's great-great-grandmother, her sister, gets the consolation piece. How it passes to Charles's late wife/Sally remains to be clarified if needed; **do not assume an unmentioned inheritance chain**.
 5. **Necklace effect:** Origin, curse reputation, prevention/repulsion versus cure, and how it interacts with the scientist's field.
 6. **Scientist:** Objective, apparatus, exposure pattern, awareness and resolution.
