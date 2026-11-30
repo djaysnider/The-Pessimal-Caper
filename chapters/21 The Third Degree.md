@@ -18,11 +18,11 @@ I was tied to a chair, arms and legs, tight enough to cut off the circulation. I
 
 “Out of it?  I don’t even know why I’m in it!”
 
-Pierce punched the zombie again.  Again, it’s head snapped back and hit mine, right in the 
+Pierce punched the zombie again.  Again, its head snapped back and hit mine, right in the exact same spot.
 
-“Wait, how can I be a suspect in the exact crime I was hired to foil?”
+“Wait, how can I be a suspect in a jewel heist I was hired to foil?”
 
-“You’re already lookin’ at 20 for attempted murder. Now if we want to add on conspiracy, theft … come to think of it is that machine gun registered?”
+“One at a time, Chase. I’ll get to you in a minute.” He turned back to the zombie. “You’re already lookin’ at 20 for attempted murder. Now if we want to add on conspiracy, theft … come to think of it is that machine gun registered?”
 
 The zombie merely groaned.  Pierce apparently took this as a personal slight and gave him another right cross, sending his head into mine for the third time since I'd awakened.
 
@@ -157,4 +157,3 @@ The moaning suddenly became louder.  I tried to do a mental inventory of how man
 “You need to untie me and grab the salt, quickly.” I said calmly.
 
 From the darkness, six arms reached out, grabbed Pierce and dragged him back to the shadows, kicking and screaming the entire way.
-
