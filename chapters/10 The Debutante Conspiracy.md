@@ -92,6 +92,22 @@ Once she was completely out of sight and on her way up, I looked over and saw Re
 
 “Yeah...”
 
-I smacked the back of his head so hard his hat flew off. “Knock it off! I need your head in the game! My eyes and ears, remember? Now come on, we've got work to do.”
+I smacked the back of his head so hard his hat flew off. “Knock it off! I need your head in the game! My eyes and ears, remember?  Stay sharp and you’ll have a great career in the detective business plus a great story when all this is over.”
+
+“Detective business?  Who says I want to be in the detective business.”
+
+“Come on, you think there’s every gonna be shortage of crime out there?  Its one of the oldest professions, and it’s really stable work.”
+
+“Maybe I want to settle down, get married, have a bunch of kids.  You can’t do that if you’re a detective constantly putting yourself in the face of danger.”
+
+“Married?! To some second-generation money, high-society dame like that?  Forget it, kid.  Her dad is basically puttin’ her up for auction tomorrow night at that ball. She’s destined for country clubs, yacht races, and some rich idiot with better skin and half your IQ.  Don’t be sap.”
+
+“Stop making a fool of myself drooling over a girl that’s out of my league?”
+
+“Now you’re getting’ it.”
+
+“The way you’re drooling over her aunt?”
+
+I paused and mentally took note to give him that one, for now.  “Come on, kid. We’ve got work to do.”
 
 [^fn1]:  As told in the not-at-all important [supplemental reading material](http://www.visitweaverbay.com/history.aspx) for those interested in the greater meta-story of Weaver Bay, setting for the Pessimal universe ...

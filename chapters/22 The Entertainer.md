@@ -138,8 +138,16 @@ Gladys pursed her lips and considered it. “No, it’s really not that pretty, 
 
 “I am so confused,” Sally said.
 
-Gladys ignored her and turned to Dennis. “Mr. Day, we’re sorry it came to this, but your publicist wouldn’t listen to reason, and we were sure you would. Our parents have organized an extremely dreary ball tonight, and the music is simply a drag. We were hoping we could persuade you to perform with them and liven things up. We will of course pay you your regular fee,” She waved and Pricilla, who immediately produced an enveloped overflowing with bills. “And, of course, Mr. See here will see to it that you get directly back to your hotel immediately after the ball.”
+Gladys ignored her and turned to Dennis.  “Mr. Day, we’re sorry it came to this, but your publicist wouldn’t listen to reason, and we were sure you would.  Our parents have organized an extremely dreary ball tonight, and the music is simply a drag.  We were hoping we could persuade you to perform with them and liven things up.  We will of course pay you your regular fee.”  She waved and Pricilla immediately produced an envelope overflowing with bills. “And, of course, Mr. See here will see to it that you get directly back to your hotel immediately after the ball.”
 
-Dennis appeared to consider this for a moment, regarded Luk See, then said finally, “Can I at least ride in the front and not the trunk this time?”
+Dennis considered this for a moment. “Well, this is a highly irregular way to book a singer, you realize. We really should do this on the up-and-up.”
+
+Pricilla nodded emphatically. “The band is union, the drinks are complimentary, and we can throw in an extra dessert with dinner.”
+
+He appeared to think about this for a moment.
+
+“Oh, please, Mr. Day.  It would mean so much to 24 of the most eligible bachelorettes in town and their influential families. Plus, this would be just you. Why you could think of it as having two shows.”
+
+Dennis lit up at that.  “Two shows,” he muttered to himself, then finally said, “Can I at least ride back to my hotel in the front seat and not the trunk this time?”
 
 Sally left the room in a huff.
