@@ -1,6 +1,6 @@
 # The Green Destiny
 
-![Noir Elevator and the Emerald Pendant](./images/Noir-Elevator-and-the-Emerald-Pendant.png)
+![19](./images/19.png)
 
 Sally and Clara exited on the 22nd floor and made their way around to a communal seating area in the corner of the floor where the other five Upper Weaver debutantes were sitting and talking as they finished off a box of chocolates of some sort.
 

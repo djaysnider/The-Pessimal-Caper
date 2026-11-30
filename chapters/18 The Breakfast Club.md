@@ -1,6 +1,6 @@
 # The Breakfast Club
 
-![a_cinematic_black_and_white_1940s_film_noir_style](./images/a_cinematic_black_and_white_1940s_film_noir_style.png)
+![18](./images/18.png)
 
 It stumbled into the hotel restaurant, having already stopped by the kitchen to pick up an ice pack. I spotted Peyton Halston-Kensington sitting with Charles Montana, eating breakfast.
 

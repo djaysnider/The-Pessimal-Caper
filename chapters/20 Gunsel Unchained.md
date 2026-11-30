@@ -1,6 +1,6 @@
 # Gunsel Unchained
 
-![Noir Showdown at the Loading Dock](./images/Noir-Showdown-at-the-Loading-Dock.png)
+![20](./images/20.png)
 
 Reggie and I got no further than the lobby before he was immediately stopped by Edward Burkman, impatiently standing at the concierge desk.
 

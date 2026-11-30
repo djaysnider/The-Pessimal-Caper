@@ -1,6 +1,6 @@
 # The Entertainer
 
-![Film Noir Trunkroom Surprise](./images/Film-Noir-Trunkroom-Surprise.png)
+![22](./images/22.png)
 
 Sally walked out of the bathroom in their suite, resplendent in her cerulean gown and impractical shoes. In her hands, she clutched her clutch bag and oversized hat; around her neck was the green destiny. Her father, who had been sitting on the couch, smoking a pipe, and reading the paper, immediately tapped out his pipe and stood up.
 

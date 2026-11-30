@@ -1,5 +1,7 @@
 # The Mysterious Bookcase
 
+![23](./images/23.png)
+
 “Reggie, where were you guys? Where’s Jack?” Sally asked in a panic as she strode back into the main lobby. “None of this is what we thought it was. The debutantes weren’t trying to steal my necklace. My necklace is what’s been scaring the zombies off. Whoever stole it hid it inside Dr. Whipple. That’s why we all assumed he was somehow in charge of all of this.”
 
 “You don’t think it was Mr. Burkman who stole it, do you? Because he’s one of the nicest men I’ve ever met.”
