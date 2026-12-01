@@ -2,7 +2,7 @@
 
 ![19](./images/19.png)
 
-Sally and Clara exited on the 22nd floor and made their way around to a communal seating area in the corner of the floor where the other five Upper Weaver debutantes were sitting and talking as they finished off a box of chocolates of some sort.
+Sally and Clara exited on the 17th floor and made their way around to a communal seating area in the corner of the floor where the other five Upper Weaver debutantes were sitting and talking as they finished off a box of chocolates of some sort.
 
 “Hey, everybody, look who I bumped into. This is Darcy Montgomery! Her grandfather is the one who designed this hotel. Darcy, this is Gladys, Hilda, Pricilla, Doris and Janette. We all went to school togther and know each other from the Dran Meadows Country Club. In fact, we practically grew up together.”
 
@@ -72,13 +72,13 @@ All of the girls except Gladys suddenly recoiled. Gladys merely sat back, crosse
 
 Sally was still trying to peace together the previous train of thought and barely caught Gladys' acknowledgement. “Well, not ‘bad’ bad. I mean, yeah, okay, sort of bad. Maybe ‘medium bad?’”
 
-“Well, I’ll let you in on a little secret then. Tonight after the dinner, we’re taking over this snoozefest. We’re sick of our parents controlling and planning everything, arranging this elaborate party, claiming its for us, when really it’s about making business deals that may include marrying us off to some slobbering sicophant as part of it. Tonight we’re going to show them who’s really in charge around here charge.”
+“Well, I’ll let you in on a little secret then. Tonight after the dinner, we’re taking over this snoozefest. We’re sick of our parents controlling and planning everything, arranging this elaborate party, claiming it's for us, when really it’s about making business deals that may include marrying us off to some slobbering sycophant as part of it. Tonight we’re going to show them who’s really in charge around here.”
 
 Sally was still deep in thought. “Yeah, sure. Sounds fun.”
 
-“Well, all right then, Darcy Montgomery. We may have a job for you. You see, we've done something a bit bad ourselves. You know, taken something that doesn't belong to us. Our man, a Chinese fellow we hired to do the deed, is dropping it off for us tonight night at 7 PM. The problem is, we've all got silly dinner engagements to meet people our parents have arranged, and we can't be there in time to meet him. Any chance you could be in Suite 2201 at 7? All you need to do is greet him, sit with him, and tell him one of us should be there within 10 minutes to give him the other half of his money.”
+“Well, all right then, Darcy Montgomery. We may have a job for you. You see, we've done something a bit bad ourselves. You know, taken something that doesn't belong to us. Our man, a Chinese fellow we hired to do the deed, is dropping it off for us tonight night at 7 PM. The problem is, we've all got silly dinner engagements to meet people our parents have arranged, and we can't be there in time to meet him. Any chance you could be in Suite 1701 at 7? All you need to do is greet him, sit with him, and tell him one of us should be there within 10 minutes to give him the other half of his money.”
 
-“Suite 2201?”
+“Suite 1701?”
 
 “7 PM tonight, yes.”
 
@@ -86,7 +86,7 @@ So, Jack was right about that, at least. Luk See was definitely involved in the 
 
 “I'll be there. Don't worry about a thing. Meanwhile, if you'll excuse me...” She held up Dr. Whimple and slipped into her impersonation of the character. “I need to dispose of someone before someone sees me walking around with him.”
 
-The girls all rocked back and forth laughing hysterically as Sally slowly backed out of the room and made her way to the elevators, where she immediately pressed the button for the ballroom on the 24th floor.
+The girls all rocked back and forth laughing hysterically as Sally slowly backed out of the room and made her way to the elevators, where she immediately pressed the button for the ballroom on the 18th floor.
 
 Once the doors closed, she immediately grabbed Dr. Whimple and started talking to him. “Okay, make this make sense. Why do you scare off zombies some of the time, and they ignore you the rest of the time?” She thought for a moment, examined the dummy closely, then came to the obvious conclusion. “Because you're basically a head on a stick sewn into clothes and that's all you ever were, weren't you. Okay, fine.”
 

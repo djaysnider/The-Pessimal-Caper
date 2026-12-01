@@ -18,7 +18,11 @@ When we hit the lobby, Reggie went immediately for the concierge desk to make hi
 
 I kept my head low, turned slightly, and spoke into my collar. “Quiet night? No one suspicious poking around the manager’s office?”
 
-“The office was locked all night, and nobody suspicious went near the door. Since then, it’s just been various staff and debutante mothers going to talk to Weatherby. Not that any of those dames are angels, mind you. What the hell have you gotten yourself into with this one, Chase?”
+“The office was locked all night, and nobody suspicious went near the door. Once Weatherby got in, there’s been a constant line of staff and debutante mothers lined up to talk to him. I wrote a list out of everybody who came in and out.” He slipped me a piece of paper behind his back. I gave it a quick glance and put it in my pocket. Might be useful, but it was unlikely any of these people stole the jewels in broad daylight with Weatherby sitting in his office.
+
+“Thanks, Meter. Go yourself a complimentary cookie from the front desk on me.”
+
+“Will do. So what the hell have you gotten yourself into with this one, Chase?”
 
 “What do you mean?”
 
@@ -26,13 +30,13 @@ I kept my head low, turned slightly, and spoke into my collar. “Quiet night? N
 
 “Ah, so you spotted Luk See?”
 
-Meter immediately started looking around the lobby enthusiastically. “No, is he here? Gezz, it’s been forever. I’d love to catch up with him. No, I’m talking about these society moms and their henchmen.”
+Meter immediately started looking around the lobby enthusiastically. “No way! I is he here? Gezz, it’s been forever. I’d love to catch up with him. No, I’m talking about these society dames and their henchmen.”
 
 “Henchmen?”
 
 “Yeah, this one over here, Miriam Henebery, threatened to have her chauffeur feed the florist to her dogs for the carnations being two shades darker than the doilies.”
 
-“Seems excessive.”
+“Well, that certainly seems excessive.”
 
 “No, excessive was what Josephine Seigmann told her dressmaker to do to the caterer with her pinking shears because the crumble topping on her coffee cake was too dry. These are some bad people.”
 
@@ -40,7 +44,7 @@ I’ve always valued Meter’s skills at reading people, so I took it under advi
 
 “There’s Yakuza here?”
 
-“Yeah, Luk See and a few dozen of his countrymen.”
+“Yeah, Luk See and a few dozen of his countrymen? They’re all over the second floor.”
 
 “Those guys ain’t Yakuza, Chase. They ain’t even Japanese. They’re Chinese.”
 
@@ -48,7 +52,7 @@ I’ve always valued Meter’s skills at reading people, so I took it under advi
 
 “Yeah, they’re all part of a group called the Tai Po Tong. If it’s related to your jewels or your debutante’s ball, I have no idea how.”
 
-“Yeah, but some of those Tongs can be just as bad as Yakuza, I hear.”
+“Yeah, but some of those tongs can be just as bad as Yakuza, I hear.”
 
 “Actually, Chase, that’s a bit of a fallacy, you see, the anti-Quing movement in the 17th century---”
 
@@ -70,7 +74,7 @@ She stopped a few feet short, not really eavesdropping, but listening to ensure 
 
 The leader seemed to be a brunette she knew as Gladys Balsam, whose family built and owned a large steel mill in the mud cove area of Weaver Bay, a few miles outside the city. “We already know where the target is, and the plan has been in motion for two weeks now. I don’t know why she’s getting cold feet now.”
 
-“She hadn’t met the Chinese man before,” said Clara Hofbauer, a stern-looking blonde girl and heiress to a food alchemy fortune, something to do with an efficient way to fuse sugar, granola, and other grains into flakes, loops, and puffed states.
+“She hadn’t met the Chinese man before,” said Clara Hofbauer, a stern-looking blonde girl and heiress to a food alchemy fortune, something to do with an efficient way to fuse sugar, granola, and other grains into flakes, loops, and puffed states.[^fn1]
 
 “What difference does that make? We paid his fee. He’ll do as we ask,” Gladys argued.
 
@@ -100,7 +104,7 @@ Reggie nodded. “Yes, miss. It was built in 1912 by the famous architect, Arnol
 
 She smiled at him like he'd just fallen into a trap. “Unique details? How intriguing. And what sort of... details were these?”
 
-“Oh, all sorts. Every building had a different one.” Tommy brightened, clearly on familiar ground. “Ours is a small rooftop observatory you can get to from the twenty-fourth floor. Only a few people know it's there, but it's spectacular. It has windows on all four sides, so you get a view of the city on all sides--the marina, the bridge, ships coming in from Weaver Bay.”
+“Oh, all sorts. Every building had a different one.” Reggie recited, thrilled that someone finally asked the question. “Ours is a small rooftop observatory you can get to from the eighteenth floor.[^fn2] Only a few people know it's there, but it's spectacular. It has windows on all four sides, so you get a view of the city on all sides--the marina, the bridge, ships coming in from Weaver Bay.”
 
 The girl went very still as a slow, delighted smile curved her mouth. "Oh, my," she began, fanning herself. "Why, Reggie. Are you suggesting what I think you’re suggesting?”
 
@@ -134,10 +138,16 @@ Reggie straightened his collar. "Is that her name?"
 
 Despite my best attempts to blend in with the wallpaper, she spotted me and spent the next ten minutes recounting everything she had overheard upstairs. Then, of course, the kid had the audacity remind me, as if I was the amateur, to stay alert and keep watching the jewels. She was going to investigate the girls, the Chinese man, the drop-off point, and the so-called timetable.
 
-I knew I should have spotted it the moment I laid eyes on the kid. She was another one of those reckless girls who thinks she's Nancy friggin' Drew. They were everywhere these days. Now, I've never actually crossed paths with Drew, I think she must work mostly on the west coast. Good thing, because if we ever crossed paths, I'd love to take that girl to task for claiming to be a detective.
+I knew I should have spotted it the moment I laid eyes on the kid. She was another one of those reckless girls who thinks she's Nancy friggin' Drew. They were everywhere these days. Now, I've never actually crossed paths with Drew, I think she must work mostly on the west coast. Good thing, because if we ever crossed paths, I'd love to take that girl to task for claiming to be a detective.[^fn3]
 
 For one thing, she's only sixteen ... though I think this is probably a ruse. She's been in the business for at least ten years now and she’s still sixteen? Must be a hell of a disguise. Hell, it's probably the only reason she's still alive. During that time, I’ve herd she faced smugglers, criminal conspiracies, and forgery rings. I also heard there may have been a kidnapper in there somewhere. The point is, as far as I know, the worst thing that's ever happened to the kid is she got clocked on the head a few times, and nearly drowned once -- okay, yeah, maybe that was an act of nature and not the bad guys. Oh, and she got tied up and left to starve in the basement of an old house once. I mean, sure, these guys usually have soft spots for young girls, or girls pretending to be young, but it seems to me if I broke up a smuggling ring, I'd be carved into bite-sized portions and fed to their dogs. The ones she meets helpfully explain their plans, lock her in a closet, and she gets rescued an hour later by a friend with a convenient flashlight and hairpin, and the criminal enterprise is suddenly insolvent by dinner time.
 
 Is this girl even licensed? I assume not, since she doesn't charge anybody and presumably covers her own expenses, too. That's where stuff starts adding up, too. Forget office rent, a license I have to keep current, and the occasional bartender who gets fixated on collecting a long-standing tab. Do you know how many bad sandwiches and bottles of rye I've had to consume in my car while the person I'm tailing sits in his apartment doing absolutely nothing interesting? It starts to add up. Must be nice to have a rich lawyer father who pays your bills and buys you ice cream for making his job easier. My old man was apparently kidnapped by a pair of cocktail waitresses 35 years ago and hasn’t been seen since, according to my mother.
 
 So, fine, let little Sally Montana have her fun and solve the case. Just once, I'd like to find an important clue in an abandoned mansion, secret passage, or under a mysterious staircase. The real world doesn't work like that, though, and I was pretty sure that, by the end of the weekend, I'd either be bailing Sally Montana out of jail for felony obstruction of justice or untying her from a chair next to an old grandfather clock somewhere.
+
+[^fn1]:  Girls family businesses are deep cut references to what the other books refer to as the “Breakfast Cereal Cabal” and Weaver Bay’s eventual feud with Battle Creek Michigan.
+
+[^fn2]:  The Hotel Beauchamp is established in The Pessimal Hero as having 18 floors, with the top floor being the Cobalt Ballroom, famous for its giant blue velvet drapes. The book makes no mention of an observatory above that.
+
+[^fn3]:  I don’t see any need to distinguish whether Nancy Drew really exists in the Pessimal continuity, or Jack genuinely doesn’t realize she’s a fictitious character. Point being, there were only a little over a dozen Nancy Drew books in 1940, and they are original continuity, where she is 16 instead of 18.

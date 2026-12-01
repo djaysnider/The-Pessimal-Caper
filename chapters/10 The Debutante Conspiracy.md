@@ -4,7 +4,7 @@
 
 While Reggie and I, in a turn of fortune that I probably should have seen coming, were being chased by zombies and targeted by a particularly malicious ventriloquist’s dummy that I was sure was behind everything, young Sally Montana was doing her part, in a cute little kid-detective way, to solve the mystery of her own stolen jewels. Once the obligatory dinner was completed, in celebration of the tireless few mothers who showed up early to hang tissue paper and streamers around the gala ballroom, the self-congratulatory society mothers and their henpecked husbands retired to the lounge for celebratory martinis, leaving the spoiled, mischievous debutantes to their own devices. Sally kept a close eye on Gladys Balsam and her Upper Weaver conspirators.
 
-The group had gathered in one of the sitting rooms adjacent to the banquet hall on the second floor to hear Hilda play a rather poor rendition of “Goodnight My Beautiful.” Sally parked herself just around the corner of the room’s arched entryway, hiding behind the curtain, and straining to hear the muffled conversations beneath the awkward playing and Janette’s wobbly singing.
+The group had gathered in one of the sitting rooms adjacent to the banquet hall on the second floor to hear Hilda play a rather poor rendition of “Goodnight My Beautiful.”[^fn1] Sally parked herself just around the corner of the room’s arched entryway, hiding behind the curtain, and straining to hear the muffled conversations beneath the awkward playing and Janette’s wobbly singing.
 
 “We’re certain everything is ready for tomorrow?” Gladys said, in her usual authoritative tone that bordered on condescension.
 
@@ -16,7 +16,7 @@ The group had gathered in one of the sitting rooms adjacent to the banquet hall 
 
 So that was it, Sally realized. They stole the necklace and were handing it off to someone tomorrow night. The only question was: For what? They said demands. Is this some kind of ransom? Were they going to blackmail her father and her family? She couldn’t imagine her father having any dark secrets, or the necklace being particularly valuable enough that he would capitulate to their demands.
 
-The necklace belonged to her mother’s side of the family, however. Her mother may have been a saint, but there were stories tracing the necklace all the way back to Beatrix Sapphire and the “mast-straighteners”[^fn1] who worked at the boatwright’s shop and tended to the first ships that settled the Weaver Bay area.  Hers was one of the oldest families.  Who knew what secrets they held.
+The necklace belonged to her mother’s side of the family, however. Her mother may have been a saint, but there were stories tracing the necklace all the way back to Beatrix Sapphire and the “mast-straighteners”[^fn2] who worked at the boatwright’s shop and tended to the first ships that settled the Weaver Bay area.  Hers was one of the oldest families.  Who knew what secrets they held.
 
 “That’s another thing to consider. What if Bellamy refuses to go along?” asked Janette, who always seemed to be nervous about something or other.
 
@@ -92,15 +92,15 @@ Once she was completely out of sight and on her way up, I looked over and saw Re
 
 “Yeah...”
 
-I smacked the back of his head so hard his hat flew off. “Knock it off! I need your head in the game! My eyes and ears, remember?  Stay sharp and you’ll have a great career in the detective business plus a great story when all this is over.”
+I smacked the back of his head so hard his hat flew off. “Knock it off! I need your head in the game! My eyes and ears, remember? Stay sharp and you’ll have a great career in the detective business plus a great story when all this is over.”
 
-“Detective business?  Who says I want to be in the detective business.”
+“Detective business? Who says I want to be in the detective business.”
 
-“Come on, you think there’s every gonna be shortage of crime out there?  Its one of the oldest professions, and it’s really stable work.”
+“Come on, you think there’s every gonna be shortage of crime out there? Its one of the oldest professions, and it’s really stable work.”
 
-“Maybe I want to settle down, get married, have a bunch of kids.  You can’t do that if you’re a detective constantly putting yourself in the face of danger.”
+“Maybe I want to settle down, get married, have a bunch of kids. You can’t do that if you’re a detective constantly putting yourself in the face of danger.”
 
-“Married?! To some second-generation money, high-society dame like that?  Forget it, kid.  Her dad is basically puttin’ her up for auction tomorrow night at that ball. She’s destined for country clubs, yacht races, and some rich idiot with better skin and half your IQ.  Don’t be sap.”
+“Married?! To some second-generation money, high-society dame like that? Forget it, kid. Her dad is basically puttin’ her up for auction tomorrow night at that ball. She’s destined for country clubs, yacht races, and some rich idiot with better skin and half your IQ. Don’t be sap.”
 
 “Stop making a fool of myself drooling over a girl that’s out of my league?”
 
@@ -108,6 +108,8 @@ I smacked the back of his head so hard his hat flew off. “Knock it off! I need
 
 “The way you’re drooling over her aunt?”
 
-I paused and mentally took note to give him that one, for now.  “Come on, kid. We’ve got work to do.”
+I paused and mentally took note to give him that one, for now. “Come on, kid. We’ve got work to do.”
 
-[^fn1]:  As told in the not-at-all important [supplemental reading material](http://www.visitweaverbay.com/history.aspx) for those interested in the greater meta-story of Weaver Bay, setting for the Pessimal universe ...
+[^fn1]:  Foreshadows the Chapter 22 reveal.
+
+[^fn2]:  As told in the [not-at-all important supplemental reading material](http://www.visitweaverbay.com/history.aspx) for those interested in the greater meta-story of Weaver Bay, setting for the Pessimal universe ...

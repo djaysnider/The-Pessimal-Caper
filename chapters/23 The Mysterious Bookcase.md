@@ -74,9 +74,9 @@ Sally immediately began examining the perimeter. Staying close to the wall. Boxe
 
 “It’s what?”
 
-“Look at the floor. The streaks in the dust. This bookshelf is...” She gave it a shove. There was a definite scraping sound, and Reggie thought he saw the entire bookshelf pivot around its center point. “Well, don’t just stand there. Help me!” she hissed.
+“Look at the floor. The streaks in the dust. This bookshelf is...” She gave it a shove. The bookshelf made a scraping sound, and Reggie watched the entire wall of tomes pivot around its center point. “Well, don’t just stand there. Help me!” she hissed.
 
-Reggie grabbed the shelf above hers and put his weight behind it. Slowly at first, then faster, the entire structure began to spin. Sally lost her footing first and fell on her hands and knees. Reggie stumbled over her and face-planted onto the floor directly behind a zombie. Six zombies, in fact. They had all come through a narrow passageway to their left and were currently gathered in a semi-circle, watching a lone figure in the far corner of the room. There, tied to a chair next to an old grandfather clock, and a table with one burning candle (yes, I know, do not start) was me. I’m sure I managed to look simultaneously horrified at my final moments before being consumed by the undead, and confused as to how they had suddenly found me behind what turned out to be a hidden door.
+Reggie grabbed the shelf above hers and put his weight behind it. Slowly at first, then faster, the entire structure began to spin. Sally lost her footing first and fell on her hands and knees. Reggie stumbled over her and face-planted onto the floor directly behind a zombie. Six zombies, in fact. They had all come through a narrow passageway to their left and were currently gathered in a semi-circle, watching a lone figure in the far corner of the room. There, tied to a chair next to an old grandfather clock and a table with one burning candle (yes, I know, do not start), was me. I’m sure I managed to look simultaneously horrified at facing my final mortal moments at the hands of the undead and confused as to how the two of them had suddenly found me behind what turned out to be a hidden door.
 
 “What the hell are you two doing here?! Get out now! Save yourselves!”
 
@@ -84,17 +84,17 @@ Sally ignored me, slowly got to her feet, and dusted herself off. “Excuse me,�
 
 “What the hell did you do?!” I demanded.
 
-Sally pointed to her necklace while Reggie untied me. “It’s the Green Destiny. Somehow it repels Zombies?”
+Sally pointed to her necklace while Reggie untied me. “It’s the Green Destiny. Somehow, it repels Zombies?”
 
 “That’s the Green Destiny?”
 
-“It is. I found it inside Dr. Whimple.”
+“It is. I found it inside Dr. Whipple.”
 
 I’ll have to admit, that made a few things fall into place for me, except one. “If you found your necklace, does that mean you got the girls who did it?”
 
 “They didn’t do it, Mr. Chase. I was completely wrong about that. Luk See was working for them, but as he said, it had nothing to do with the necklace. That’s still a mystery we need to solve.”
 
-“It’s a mystery I need to solve kid. What time is it?”
+“It’s a mystery I need to solve, kid. What time is it?”
 
 “About 7:30,” Reggie offered.
 
@@ -112,17 +112,17 @@ I’ll have to admit, that made a few things fall into place for me, except one.
 
 “You mean you know who the thief is?” Reggie asked, amazed.
 
-“Well, no,” I admitted, “but it’s a well-known technique used by the great detectives -- Holmes, Poirot, Wolfe. I’ve always wanted to try it. This will be my big chance!”
+“Well, no,” I admitted, “but it’s a well-known technique used by the great detectives -- Holmes, Poirot, Wolfe.[^fn1]  I’ve always wanted to try it.  This will be my big chance!”
 
 “I don’t think that’s exactly how it works,” Reggie said.
 
 “It will work!” I insisted.
 
-Sally, meanwhile, was ignoring both of us and was fascinated with the grandfather clock leaning against the wall.
+Sally, meanwhile, ignored us both and was more fascinated by the grandfather clock leaning against the wall.
 
 I decided to humor her, even though I knew I would regret it. “Something wrong, kid?”
 
-She stepped back and grabbed her chin. “Something doesn’t seem right. This clock is wound and ticking.”
+She stepped back and grabbed her chin. “Something doesn’t seem right. Somebody would this clock up. It’s ticking.”
 
 “Yes, that’s what most grandfather clocks do in my experience.”
 
@@ -138,10 +138,10 @@ She was really starting to get on my nerves. “Kid, in my experience, no wisdom
 
 “Come on, kid, it’s my Poirot moment!”
 
-She pointed to the bookcase behind us. “Follow the footprints in the dust back to the elevator. Watch out for zombies though, if you’re not wearing a cursed family heirloom.”
+She pointed to the bookcase behind us. “Follow the footprints in the dust back to the elevator. Watch out for zombies, though, assuming you’re not wearing a cursed family heirloom.”
 
-I was ready to strangle her now. “Fine, check out your clock. Can we at least be quick about it? My bonus hinges on the ball going off without a hitch, and that means you and your necklace need to be there and be seen.”
+I had no way of knowing, but I was convinced Nancy Drew would be equally as tough, and obnoxious, if I ever got to meet her. As it was, I bit down and kept myself from strangling Sally Montana for the moment. “Fine, check out your clock. Can we at least be quick about it, though? My bonus hinges on the ball going off without a hitch, and that’s going to require you and your necklace to be seen up there.” I rubbed the back of my head. “Oh, and my continued consciousness depends on getting an ice pack in the next few minutes.”
 
-She handed the light to Reggie and had him shine it on the clock for her. She studied all of the components for a few moments, then the frame and the surrounding wall. Finally, she turned to me, smiled, and began adjusting the clock hands. When it read midnight, the chimes struck, the wall rattled, and a scraping sound rang out. Slowly, the clock slid back on one side, as if it were a door on a hinge. From the space behind it, an eerie green-blue glow began to fill the room.
+She handed the light to Reggie and had him shine it on the clock for her. She studied all of the components for a few moments, then the frame and the surrounding wall. Finally, she turned to me, smiled, and began adjusting the clock hands. When it read midnight, the chimes struck, the wall rattled, and a scraping sound rang out. Slowly, the clock slid back on one side, as if it were a door on a hinge. From the space behind it, an eerie green-blue glow began to fill the room. The kid beamed with pride. I suppose she deserved that one. I could only think this case had just taken a strange new turn right before I was prepared to crack it.
 
-“Aw, hell.” I exhaled slowly. The case had just taken a new weird turn.
+[^fn1]:  Like Drew, maybe Holmes, Poirot, and Wolfe are real detectives in the Pessimal universe, or maybe Jack has some delusional erotomania concerning detectives in literature. I don’t need to answer that.

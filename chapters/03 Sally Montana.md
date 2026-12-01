@@ -54,7 +54,7 @@ I waited until they exited the salon, Sally beaming with pride, her father looki
 
 “Yes, there was the hotel detective, a Mr. Pierce.”
 
-My heart dropped to my shoes. “Alastair Pierce?”
+I felt my heart land in my shoes upon hearing that name. “Alastair Pierce?”
 
 “I believe it was, yes. Do you know him?”
 
@@ -82,7 +82,7 @@ He wasn’t wrong. Pierce was a dim-witted brawler who found it easier to beat c
 
 “What’s the actual value of the necklace?”
 
-“Oh, I’m sure I don’t know. It can’t be much. It’s very old and has been in my family for generations. There are ... legends ... but I’m sure you aren’t the type to believe in those.”
+“Oh, I’m sure I don’t know. It can’t be much. It’s very old and has been in my ex-wife’s family for generations, passed down between first-born daughters since the 17th century, I should think. There are of course ... legends ... Sally’s mother used to tell her those stories, so she knows far more about those than I do.  I’m sure you aren’t the type to believe in those, however.”
 
 “You’d be surprised at some of the stuff I’ve seen.” I thought for a minute. “Do you have any enemies? People you might have crossed at some point who might be looking for payback.”
 
@@ -94,7 +94,7 @@ Montana chuckled. “Mr. Chase, I’m a dentist -- mostly, I treat children. Whi
 
 “I wouldn’t put it past half the society dames.”
 
-“I would say only half is being generous. Those are 23 of the most well-to-do suburban housewives in the city, and Peyton is, shall we say, a social climber.” He smirked. “Well, of course, you’ve met her.”
+“I would say only suspecting half is being generous. Those are 23 of the most well-to-do suburban housewives in the city, and Peyton is, shall we say, a social climber.” He smirked. “Well, of course, you’ve met her.”
 
 “I’ve met her.” I stroked the stubble on my chin, trying to find an angle for dealing with her going forward.
 
@@ -120,9 +120,9 @@ Sally forced a smile with no actual joy onto her face. “I suppose so.”
 
 I filed that interesting little reaction away in the back of my head to revisit later.
 
-“Alright, I’ll leave you two to the fudge. Remember, if we bump into each other at the hotel, don’t act like you know me, and don’t approach me to give me information about the case. If you see anything suspicious -- someone taking an interest in the necklace or asking a lot of strange questions -- put it in a note and leave it at the front desk for me. Above all, remember, if you suspect someone, don’t try to handle them yourself. Leave any rough stuff to me. That’s what I’m being paid for.”
+“Alright, I’ll leave you two to the fudge. Remember, if we bump into each other at the hotel, don’t act like you know me, and don’t approach me with information about the case. If you see anything suspicious -- someone taking an interest in the necklace or asking a lot of strange questions -- put it in a note and leave it at the front desk for me. Above all, remember, if you suspect someone, don’t try to handle them yourself. Leave any rough stuff to me. That’s what I’m being paid for.”
 
-“Fair enough, sir,” Montana smiled and nodded. “What will you do in the meantime?”
+“Fair enough, sir.” Montana smiled and nodded. “What will you do in the meantime?”
 
 “In the meantime, I’ve somehow got to find a suspect for a crime that hasn’t even been committed yet and try to figure out how they’re going to pull it off before they do.”
 

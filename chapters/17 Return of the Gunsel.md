@@ -18,7 +18,7 @@ Reggie finally stopped at the counter and began rummaging through the cabinet fo
 
 “No, no, I mean ... nevermind. Now, 1412 called, they didn't get maid service today and want fresh towels. 819 ordered room service and it arrived already eaten. I need to run another dinner up there while I figure out who ran the last one and fire them. Finally, the gentlemen in the second floor banquet hall have had a truck, full of equipment arriving within the hour and have requested a few strong young men with carts to help them move some of the heavier stuff upstairs. Erm, you'll have to do. See if you can scrounge up anyone else.”
 
-“Yes, sir, Mr. Carson,” he said and led Sally over toward the opposite end of the lobby. They made it halfway before hearing the familiar voice of Darla Montgomery.
+“Yes, sir, Mr. Carson,” he said and led Sally over toward the opposite end of the lobby. They made it halfway before hearing the familiar voice of Darcy Montgomery.
 
 “Oh, Reggie!”
 

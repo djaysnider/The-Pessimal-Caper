@@ -26,7 +26,7 @@ Eugene McDougal was the type of person who was rarely nice for nice's sake. Reg 
 
 “Yeah, for one of the trumpet players in the ballroom.”
 
-“Why don't you do that, and I'll run the luggage up.”
+“Why don't you do that, and I'll run the luggage upstairs for you.”
 
 Reggie weighed the benefits of keeping Eugene occupied and out of his hair for a few minutes against what would likely be nearly a dollar in tips.
 
@@ -60,9 +60,7 @@ Eugene blinked. “I didn't ask about eight.”
 
 “Exactly.”
 
-Eugene stopped, cocked his head to one side, and inspected the items on the cart.
-
-“Who’s the hat for?”
+Eugene stopped, cocked his head to one side, and inspected the items on the cart. “Who’s the hat for?”
 
 “Mei.”
 
@@ -74,11 +72,11 @@ Eugene stopped, cocked his head to one side, and inspected the items on the cart
 
 “No. Mei.”
 
-“What’s the name of the lady in 1219?”
+Eugene straightened his hat and held up one finger. “What’s the name of the lady in 1219?”
 
 “No, Watt is the guy in 824?”
 
-“I’m not asking you who’s in 824!” Eugene demanded.
+“I’m not asking you who’s in 824!”
 
 “Hu’s in 504.”
 
@@ -86,7 +84,7 @@ Eugene stopped, cocked his head to one side, and inspected the items on the cart
 
 “I’m not.”
 
-Eugene took another deep breath. “Who is in 504?”
+Eugene took another deep breath and paced a short line twice, but he did it confidently. “Who is in 504?”
 
 “Not yet,” said Reggie. “But his luggage will be.”
 
@@ -102,7 +100,7 @@ At this point, a small gentleman in a gray suit approached the counter and prese
 
 “Yu,” he said.
 
-"Who, Me?" Eugene snapped to attention. “Yes, sir? How can I be of service?”
+Eugene snapped to attention. "Who, Me? Yes, sir? How can I be of service?”
 
 The gentleman nodded.
 
@@ -110,7 +108,7 @@ Eugene stared at him expectantly.
 
 “Yu," the man said at last.
 
-“Yes, sir. I am at your disposal, sir, whatever you need.”
+“Yes, sir. As I said, I am at your disposal, sir, whatever you need.”
 
 The gentleman pointed to his ticket.
 
@@ -118,9 +116,7 @@ Reggie reached around and grabbed it from him. “Good morning, sir. You are in 
 
 The gentleman smiled and walked over in the direction Reggie indicated.
 
-Eugene stared after him.
-
-“You knew who that was?”
+Eugene stared after him. “You knew who that was?”
 
 “Of course.”
 
@@ -136,9 +132,7 @@ Eugene stared after him.
 
 “It told me his name.”
 
-Eugene took a long breath. It was a fine breath, full of hope and the promise of a fresh beginning.
-
-“Reggie. Let's start again. Who is on five?”
+Eugene took a long breath. It was a fine breath, full of hope and the promise of a fresh beginning. “Reggie. Let's start again. Who is on five?”
 
 “Mr. Hu.”
 
@@ -154,9 +148,7 @@ Eugene took a long breath. It was a fine breath, full of hope and the promise of
 
 “No, he's already checked in and is waiting for his bags.”
 
-Eugene stared at Reggie like a particularly dim dog trying to read a bus-route map. The telephone rang. Reggie picked it up before it was finished.
-
-“Bell desk. Yes, Maestro Bellamy. Certainly, Maestro Bellamy. I was just headed to lost and found. If I see it, I'll have it sent up immediately.”
+Eugene stared at Reggie like a particularly dim dog trying to read a bus-route map. The telephone rang. Reggie picked it up before it was finished. “Bell desk. Yes, Maestro Bellamy. Certainly, Maestro Bellamy. I was just headed to lost and found. If I see it, I'll have it sent up immediately.”
 
 He hung up and made a note.
 
@@ -182,7 +174,7 @@ He hung up and made a note.
 
 “That’s what I meant.”
 
-A tall, thin gentleman in a battered overcoat entered the lobby. He wore a crushed hat over curly reddish-blonde hair, carried a walking stick, and had a small automobile horn tucked under one arm. He approached the desk without saying a word.
+A tall, thin gentleman in a battered overcoat entered the lobby. He wore a crushed hat over curly, reddish-blonde hair, carried a walking stick, and had a small automobile horn tucked under one arm. He approached the desk without saying a word.[^fn1]
 
 Reggie smiled.
 
@@ -441,3 +433,5 @@ Eugene stared after him. “I don't understand that boy.”
 “Neither do I,” Weatherby said. “But if I ever need to move a piano through a revolving door, he's the first man I'm calling.”
 
 From somewhere near the elevators came a triumphant blast of an automobile horn. Eugene seized the telephone. “Ballroom! Tell Maestro Bellamy we've found his mute!”
+
+[^fn1]:  ... and is absolutely NOT Harpo Marx

@@ -2,7 +2,7 @@
 
 ![18](./images/18.png)
 
-It stumbled into the hotel restaurant, having already stopped by the kitchen to pick up an ice pack. I spotted Peyton Halston-Kensington sitting with Charles Montana, eating breakfast.
+I stumbled into the hotel restaurant, having already stopped by the kitchen to pick up an ice pack. I spotted Peyton Halston-Kensington sitting with Charles Montana, eating breakfast.
 
 “Mmmm, coffee, yes, I’d love some,” I said as I stumbled up to them and collapsed in the fourth chair at their table. They all sat up in interest. “Oh, toast too, if you have any. It’s been a long night.”
 

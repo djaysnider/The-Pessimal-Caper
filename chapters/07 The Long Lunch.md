@@ -198,7 +198,7 @@ Sally raised one eyebrow as if it had never dawned on her that she could just �
 
 “Name's Jack Chase. I’m not investigating anything, and if you don't open that safe for this girl right now, I’ll stop being discreet about it.”
 
-Weatherby stared at me for a moment. Then slowly pushed his chair back from his desk to reveal the safe. He spun the wheel like an expert, almost instinctively stopping on the correct number each time. Numbers, I noted, that he had committed to memory. When the sequence was done, he pulled the large, silver handle and the safe effortlessly opened revealing a large wooden box.
+Weatherby stared at me for a moment. Then slowly pushed his chair back from his desk to reveal the safe. He spun the wheel like an expert, almost instinctively stopping on the correct number each time. Numbers, I noted, that he had committed to memory. When the sequence was done, he pulled the large, silver handle and the safe effortlessly opened, revealing a large wooden box.
 
 “That's it, Sally said.”
 
@@ -248,10 +248,16 @@ Suddenly, it dawned on me. “Because, like an idiot, I announced exactly how to
 
 “What do you need, Mr. Chase?” Sally asked.
 
-“First off, this stays between the four of us. Don’t let on that we know it’s been stolen. That means not your aunt, not your father.” I turned to Weatherby, “And not your idiot hotel detective. The last thing I need is competition with competing motives working the same case. Are we in agreement?”
+“No, no, no,” Weatherby pounded on his desk. “I want you out of my hotel, Mr. Chase. I will not have you undermining my house detective’s investigation into this matter. This must be conducted with a certain degree of decorum and confidence. You, on the other hand, are a menace. I'll soon have a bull retrieve the fine China and arrange the place settings for the dinner rush.”
+
+“Listen, Weatherby. I know for a fact that, officially, only two people have the combination to that safe. You’re one of them. That makes you prime suspect number one. You know what that meathead detective of yours does to suspects?”
+
+Weatherby gulped and began to pale.
+
+“If you know what’s good for you and your hotel, I’d keep this between the four of us. Don’t let on that we know it’s been stolen.” I turned to Sally. “That means not your father, definitely not your aunt who hired me to protect it...” I turned to Weatherby. “...and not your idiot hotel detective. Are we in agreement?”
 
 Weatherby was starting to visibly sweat. He glanced at the kid's plastic necklace and nodded quickly.
 
 “Good, now we can be reasonably certain whoever committed that crime was in the lobby yesterday near your stand when I alerted them to the jewels and gave them the plan. If they were in the lobby and didn’t commit the crime, then maybe they saw someone who took a particular interest in us and my story. For that, we need to go through your register and find everybody who checked in or out during that time.”
 
-[^fn1]:  Yes, I am aware its not at all funny. It IS word count, however, approximately gag-sized and its action is plot shaped for what will eventually go there.
+[^fn1]:  Yes, I am aware its not at all funny. It IS word count, however, approximately gag-sized and its action is plot shaped for what will eventually go there

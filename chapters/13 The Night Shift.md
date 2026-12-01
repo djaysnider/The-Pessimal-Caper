@@ -18,7 +18,7 @@ He got no further than thirty feet before an elderly man with a very familiar wo
 
 Reggie stopped. “Certainly, Mr. Burkman. What can I do for you?”
 
-“Well, I’ve got a lovely fan ... er lady companion, I suppose you could say ... who desperately wants to have a few drinks and dances this evening. I was wondering if you might take Doctor Whipple here upstairs to the room and put him to bed.” He smiled and winked mischievously as held out two quarters between index and ring finger.
+“Well, I’ve got a lovely fan ... er lady companion, I suppose you could say ... who desperately wants to have a few drinks and dances this evening. I was wondering if you might take Doctor Whipple here upstairs to the room and put him to bed.” He smiled and winked mischievously as he held out two quarters between his index and middle fingers.
 
 “Certainly, Mr. Burkman,” Reggie said, accepting the coins and lifting his hand in respect. Room 1517, right?”
 
@@ -46,11 +46,11 @@ Reggie doffed his cap again as Jenkins started back to the kitchen, double-time.
 
 “Look, kid, we’re all doing a lot of unpleasant things right now, but the fewer middle and upper management types in this hotel tonight the better, so let’s just put everyone at ease and try to get them to go home.”
 
-It was at this point the clarinet player came back, looking no less confused than before, still trying to get back to the elevator and practice.
+At that point, the clarinet player came back, no less confused than before, still trying to get back to the elevator and practice.
 
 “Sorry, pal, I just couldn’t have Jenkins looking at you in that state. People talk. You understand, right?” Yes, I realize I had started talking to zombies, even though they themselves didn’t seem to notice. This one just continued shuffling toward the elevator.
 
-That is, until he spotted Reggie, at which point his eyes went wider, he double his pace, and took the widest possible arc around Reggie, never taking his eyes off him, until he was safely in the elevator and the doors were closing.
+That is, until he spotted Reggie, at which point his eyes went wider, he doubled his pace, and took the widest possible arc around Reggie, never taking his eyes off him, until he was safely in the elevator and the doors were closing.
 
 “See, that guy runs on pure instinct, and even he’s starting to see a real change in you. I’m tellin’ ya, by this time tomorrow, everyone here’s gonna owe you a favor. You’ll probably be running the place.”
 
@@ -88,9 +88,9 @@ I instantly recoiled two paces back from the front of that cart. “Jeez, kid, y
 
 “Not afraid, kid, just apparently more aware than you are of how dangerous those things are when left unattended!”
 
-There was a moan of disgust from the doorway to the loading dock. I turned to see a tall figure with hollow eyes, sunken cheeks, and one arm missing below the elbow. To his credit, he was still wearing most of a bellboy’s uniform and hat.
+A moan of disgust came from the doorway to the loading dock. I turned to see a tall figure with hollow eyes, sunken cheeks, and one arm missing below the elbow. To his credit, he was still wearing most of a bellboy’s uniform and hat.
 
-“Eugene!” Reggie ghasped.
+“Eugene!” Reggie gasped.
 
 “Eugene?!” Sally exclaimed. “He looks like ... like ...”
 
@@ -100,15 +100,15 @@ I attempted to be the voice of reason. “Yes, fine, the hotel is in the middle 
 
 “Exactly why you should believe me when I say this is a small problem and not one you need to worry -- or tell anyone -- about.”
 
-“How can I not---“
+“How can I not---”
 
-“And in exchange for your cooperation, I will go along with your unnecessarily elaborate plan involving the Upper Weaver girls and the necklace, okay? Happy? Now, you go deliver Reggie’s luggage for him. Reggie, you get that suite number for her. I’m going to try to get this big fella downstairs to the storage room with the others.”
+“And in exchange for your cooperation, I will go along with your unnecessarily elaborate plan involving the Upper Weaver girls and the necklace, okay? Happy? Now, you go deliver Reggie’s luggage for him. I’m going to try to get this big fella downstairs to the storage room with the others. Reggie, you go get the master key for that elevator. We’re dumping zombies off in the storage room downstairs. I need you to disable the call button so they can’t just take the care and ride back up.”
 
-“How many others are there??!”
+“Others?! How many others are there??!”
 
 “Look, we can discuss all this later. Right now, I need this elevator to get him down to the storage room. You can take one of the main elevators in the lobby.”
 
-Sally did as she was told, and she and Reggie backed out to the main lobby. I pressed the call button and tried to make small talk with Eugene as we waited for the elevator. Eugene wasn’t having any of it, though, and was very insistent on following Sally and Reggie to the lobby. Despite being considerably bigger than him and having both arms and working eyes, he was surprisingly tough and kept pressing me back. This was no good. Obviously, if he made it to the lobby and was spotted, we could kiss all of our plans goodbye.
+Sally did as she was told, and she and Reggie backed out to the main lobby. I pressed the call button and tried to make small talk with Eugene as we waited for the elevator. Eugene wasn’t having any of it, though, and insisted on following Sally and Reggie to the lobby. Despite being considerably bigger than him and having both arms and working eyes, he was surprisingly tough and kept pressing me back. This was no good. Obviously, if he made it to the lobby and was spotted, we could kiss all of our plans goodbye.
 
 “Come on, big guy, why don’t we go have a smoke or something. You don’t want to go in there, they’ll put you to work.”
 
@@ -124,4 +124,6 @@ I turned to find the source of whatever had driven him back and saw him for the 
 
 “What the hell are you supposed to be?”
 
-“I,” he said, bowing with a flourish, “am The Apparition, at your service.”
+“I,” he said, bowing with a flourish, “am The Apparition, at your service.”[^fn1]
+
+[^fn1]:  As with all analogs, not at all to be confused with “The Shadow” in appearance or personal history.

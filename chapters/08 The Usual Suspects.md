@@ -2,21 +2,21 @@
 
 ![08](./images/08.png)
 
-There wasn’t much time, the ball was in just over 24 hours, and I had less time than that to save Sally’s big day and my $200 bucks. By my estimates, we had at least a dozen suspects who were in the vicinity of the bell boy’s stand the previous afternoon. Not wanting to waste any time, I immediately cornered the paper boy who works the lobby and would have seen just about everybody who came in and out over the course of the day. I pulled two quarters out of my waist pocket and tried to approach him quietly in between rushes of people.
+There wasn’t much time to work with. The ball was in just over 24 hours, and I had less time than that to save Sally’s big day and my $200 bucks. By my estimates, we had at least a dozen suspects who were in the vicinity of the bell boy’s stand the previous afternoon. Not wanting to waste any time, I immediately cornered the paper boy who works the lobby and would have seen just about everybody who came in and out over the course of the day. I pulled two quarters from my waist pocket and tried to approach him quietly between rushes of people.
 
-“EXTRA! EXTRA! READ ALL ABOUT IT! WALTERS LEADS CINCINNATI TO EVEN THE SERIES IN A 5-2 VICTORY.”
+“EXTRA! EXTRA! READ ALL ABOUT IT! WALTERS LEADS CINCINNATI TO EVEN THE SERIES IN A 5-2 VICTORY.”[^fn1]
 
 “Say, kid, can I ask you a few questions?”
 
 “DEPENDS. ARE YOU GONNA BOOT ME THOSE ROUGHS IN YOUR HAND, JEFF?”
 
-“It’s, Jack, actually. Jack Chase. Can you keep your voice down for a minute?”
+“It’s Jack, actually. Jack Chase. Can you keep your voice down for a minute?”
 
-“NEIGHO, POPS. I’M SLAVIN’ FOR FEWS AND TWO HERE. IF I GET QUIET, THE MONEY DRIES UP.”
+“Neigho, Pops. I’m slavin’ for fews and two here. IF I GET QUIET, THE MONEY DRIES UP.”
 
 I tossed him a quarter, and leaned in. “Yesterday afternoon, you were here in the lobby right?”
 
-“SOLID, POPS. HAD THE WHOLE ROOM CORNER SEWED UP. HEY NOW, I KNOW YOU.”
+“Solid, pops. Had the whole room corner sewed up. Hey now, I know you.”
 
 “Keep your voice down, kid.”
 
@@ -28,55 +28,55 @@ I tossed him a quarter, and leaned in. “Yesterday afternoon, you were here in 
 
 Half the lobby turned to look at us. “Exactly,” I said.
 
-“COME OFF IT, EVERYBODY KNOWS YOU’RE THE DICK THAT QUEEN HIRED.”
+“Come off it, everybody knows you’re the Dick that queen hired.”
 
 “Queen?”
 
-“SHE’S A REAL HUMMER.”
+“She’s a real hummer.”
 
 “She’s not royalty, kid.”
 
-“NAH, SHE’S IN THE GROOVE.”
+“Nah, she’s in the groove.”
 
 “She’s in a groove?”
 
-“YOU'RE ONE SQUARE SNATCHER, JEFF.”
+“You're one square snatcher, Jeff.”
 
 “I've been called worse by better people, so don’t waste your breath. On second thought, that’s not much of a loss either.” I held up the other quarter. “Did you notice anybody paying particular attention to us when we were talking yesterday?”
 
-“HARD TO SAY. PRETTY MUCH EVERYBODY WAS LAMPIN’ THAT FINE DINNER.”
+“Hard to say. Pretty much everybody was lampin’ that fine dinner.”
 
 “It was closer to lunch.” I handed him the quarter, then added, “Speak normal,” before I let go of it.
 
-“THERE WAS HALF A DOZEN OF THE HOTEL STAFF AND A COUPLE OF THEM CONVENTION GUYS OVER THERE.” He pointed toward the concierge desk. Close enough to where we were to be of concern. “THEN OVER BY YOU THERE WAS THAT BEVERLY HILLS DAME. SHE WAS SITTIN’ ACROSS FROM SLUGGER SLATTERY. THEN THERE WAS THAT ICKY CAT WITH THE NICE FRONT ON YOUR LEFT DUKE.”
+“There was half a dozen of the hotel staff and a couple of them convention guys over there.” He pointed toward the concierge desk.  Close enough to where we were to be of concern. “Then over by you there was that Beverly Hills DAME. SHE WAS sittin’ across from Slugger Slattery. Then there was that icky cat with the nice front on your left duke.”
 
 “English, son.”
 
-“NAH, NOT ENGLISH. PRETTY SURE HE WAS A CHINESE MAN.”
+“Nah, not English. Pretty sure he was a Chinese man.”
 
 “Purple suit? Wide-brimmed hat?”
 
-“THAT’S THE CAT.”
+“That’s the cat.”
 
 “Luk See.”
 
-“SEE WHAT?”
+“See what?”
 
 “Nevermind. He’s Japanese. Is that everyone?”
 
-“THERE WAS ONE OTHER GUY. REAL YARD DOG IN A WINKLED VINE. I THINK HE JUST JUMPED INTO PORT.”
+“There was one other guy. Real yard dog in a winkled vine. I think he just jumped into port.”
 
 “He jumped into what?”
 
-“PORT. TOWN. YOU HEP?”
+“Port. Town. You hep?”
 
 “I'm asking the questions, son.”
 
-“DON'T BLOW YOUR WIG, JEFF. CAT WAS SALTY, SEE? HAD A SQUEAK BOX AND A SKY PIECE LIKE A BUSTED LAMPSHADE.”
+“Don't blow your wig, Jeff. Cat was salty, see? Had a squeak box and a sky piece like a busted lampshade.”
 
 By then, I was sure the kid was just leading me on, hoping to get another quarter. The kid did promise to come find me if he heard anything about stolen jewelry. I could only hope he didn’t.
 
-The “Beverly Hills dame” he referenced was and Lacey Adams-Barnes. She and her husband Joe were big-time philanthropists looking to get a new theater built in the city. Not the type of people who would steal jewels from a little girl’s debutante ball, but then those Beverly Hills types can get a little strange at times.
+The “Beverly Hills dame” he referenced was and Lacey Adams-Barnes. She and her husband Joe were big-time philanthropists looking to get a new theater built in the city.[^fn2]  Not the type of people who would steal jewels from a little girl’s debutante ball, but then those Beverly Hills types can get a little strange at times.
 
 I spotted them at the hotel bar. He smoked a cigar and nursed a martini. She was sitting next to him, staring off into the distance, hands clutching her bag in her lap.
 
@@ -208,11 +208,11 @@ As luck would have it, five minutes later, Luk See stepped off the elevator, hea
 
 “That’s exactly what a guilty person would say. What’s a Yakuza hitman doing playing fetch for the Chinese Tongs, anyway?”
 
-“Yakuza?! I just did a couple of jobs for them when they had trouble getting visas. I’m not even Japanese.”
+“Yakuza?! Only freelance. I’m not Japanese.”
 
-“So, you always worked for the Tongs?”
+“So, you’ve always worked for the Tongs?”
 
-“I’m a freelancer, Chase. I’ve worked for everybody over the years. The Yakuza, the Genovese, the Bonannos, the Chicago Outfit, Dillinger, The Mills Brothers, all the way back to the Irish Mafia.”
+“Worked for everybody once. Yakuza, Genovese, Bonannos, Chicago Outfit, Dillinger, Mills Brothers, Irish Mafia.”
 
 “You were in the Irish Mafia?”
 
@@ -220,20 +220,30 @@ As luck would have it, five minutes later, Luk See stepped off the elevator, hea
 
 “With a name like Luk See? Pull the other one.”
 
-“My real name is Luke Campbell. Get it ? ‘Lucky’ Luke C? Lucky C? Luk C?”
+“Real name’s Luke Campbell.”
 
-“You’re Irish?!”
+“So?”
 
-“You can’t tell from the accent?”
+“‘Lucky’ Luke C? Lucky C? Luk C?”
+
+“Wait, are you telling me you’re ‘Irish’ Irish?!”
+
+“Didn’t spot my accent?”[^fn3]
 
 “Honestly, these are the most words you’ve said to me in seven years.”
 
-“Exactly, if I stole something you were looking for, would I be sticking around the hotel talking to you? Come to think of it? Why am I talking to you at all?” He pushed me to one side and headed for the doors.
+“If I were guilty, I wouldn’t be talking to you now.” He pushed me to one side and headed for the doors.
 
 “What do the Tongs want with those jewels, Luk?”
 
-“Why don’t you ask them?” He said without turning around.
+“Ask them.” He said without turning around.
 
-“Because I’m asking you.”
+“I’m asking you.”
 
-“Why would I know? I’m not working for them,” he said as he pass through the revolving doors and out into the street.
+“Don’t know. I’m freelance,” he said as he passed through the revolving doors and out into the street.
+
+[^fn1]:  The newsboy is an amalgamation of the know-it-all street kid selling papers in movies and radio shows. The too-loud voice pattern is an homage to Henry Aldrich.
+
+[^fn2]:  Joe Barnes and Lacey Adams are obvious analogs for George Burns and Gracie Allen.
+
+[^fn3]:  Originally, the Chinese tong was legitimately Japanese Yakuza. Two problems arose ... 1) Japanese holding a convention like this in America on the eve of WWII was highly unlikely. 2) None of the names I was using for the Abbot and Costello gags were Japanese names, they were Chinese. So, I made a pivot and invented this joke to cover for it.
