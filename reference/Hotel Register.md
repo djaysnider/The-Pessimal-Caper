@@ -1,6 +1,6 @@
 # Hotel Beauchamp — Guest Register
 
-*The Pessimal Caper · October 1940*
+## *The Pessimal Caper · October 1940*
 
 Based on Chapters 1–23 of the current manuscript. **Confirmed** means the text directly establishes the assignment, rental, or use described. **Inferred** means the identification depends on clues across scenes. **Unknown** marks a missing identity or room number. A room can be confirmed for a particular use while its registered occupant remains unknown.
 
