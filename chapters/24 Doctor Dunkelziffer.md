@@ -1,5 +1,7 @@
 # DR. DUNKELZIFFER
 
+![24](./images/24.png)
+
 I followed Reggie and Sally down a narrow passageway towards a room bathed in sickly green light.  The air smelled of ozone, and I could hear machinery humming, popping, and sparking.  The green glow came from a large, round tank of glowing liquid in the middle of the room, fed by various tubes and glass pipes.  An older gentleman in a white lab coat ran frantically between the equipment, occasionally ducking under pipes and stepping over bits of sparking machinery.  He had a wild mess of white hair and spectacles so thick they made his eyes seem comically oversized.
 
 He glanced at us for a moment, continued his work, then pulled off his rubber gloves and nodded toward Reggie.  “Have you brought my dinner then?” he asked.  His accent was very thick German.
