@@ -1,3 +1,7 @@
+# Dr. Dunkelziffer
+
+![25](./images/25.png)
+
 We entered the Cobalt Ballroom to find far less chaos than I expected. First of all, to my great surprise, Maestro Bellamy dropped the curtain as soon as the band began performing, and debutantes and sweaty, bourgeois brats danced on the floor, along with a couple of the parents. All were blissfully unaware that the orchestra was made up entirely of the undead because, as I later learned, Bellamy bribed the union workers assembling the stage lights to hang the trusses backward and aim their powerful beams directly at the audience, reducing the orchestra to a silhouette. Provided one did not study the scene too closely, lest they realize the drummer’s jaw was mostly disconnected and dangling precariously from his face, and a couple of the trumpet players only had one arm, everything appeared completely normal. In fact, the band was incredibly good, a tribute to their 72-hour rehearsal.
 
 I immediately gestured for Sally and Reggie to start locking the doors as I walked to the stage and grabbed the microphone. Heart racing, I was really excited to find out how I was going to crack the case and identify the conspiracy behind the theft of the Green Destiny.
@@ -14,7 +18,7 @@ Bellamy shrugged, dropped the third verse of Glenn Miller and at once put the ba
 
 Reggie coughed under his breath in the corner. “Aside from the person who thought it up, of course?” Otherwise he seemed incredibly enthusiastic.
 
-I pointed directly at him. “Not quite, my young friend. I, with my amazing powers of deduction, could deduce it, because in fact it took four people to conceive of it.” 
+I pointed directly at him. “Not quite, my young friend. I, with my amazing powers of deduction, could deduce it, because in fact it took four people to conceive of it.”
 
 Four. That was a good number, right? Four? I didn't want to overdo things. Four was impressive, but still comparatively modest. Now I just needed to figure out which four of them did it and how they pulled it off.
 
@@ -28,11 +32,11 @@ The interruptions were becoming tiresome. “No, I said I foiled the attempt to 
 
 I must admit a liberal definition of “stolen” was the only thing keeping me from my bonus, and Peyton Halston-Kensington was standing there in the corner of the room, hanging on my every word. “Well, it was what we call in my profession ‘mostly stolen.’ It only counts as stolen in the legal sense but leaves open specifically defined gray areas for insurance and investigative purposes.”
 
-A murmur ran through several members of the crowd. More than one person seemed to agree with me on these finer points. 
+A murmur ran through several members of the crowd. More than one person seemed to agree with me on these finer points.
 
 “Allow me to explain.[^fn1] The item in question dates back to the early days of the founding of this great city, originally the treasured possession of a mast-straightener from Massachusetts named Beatrix Sapphire, also one of the founding mothers of the city and the root of one of the oldest families in the quad cove area.  Through generations of intermingling family lines, the necklace, as of this evening, becomes the possession of young Sally Montana there.”
 
-Sally dutifully showed off the necklace again and accepted a smattering of applause for her efforts. I ignored this and continued. “As this was long advertised in the paper as the first time the necklace was to make a pubic appearance, naturally there were multiple interested parties, but only one with the real opportunity. You see, one simply doesn't steal a necklace like the Green Destiny. It's unique and famous. You can't go to your local fence or pawn shop to unload it. You can't wear it around town. You need someone with connections who can give you fair market value and who can unload it on a less-local market where it won't be immediately recognized, preferably something overseas.” 
+Sally dutifully showed off the necklace again and accepted a smattering of applause for her efforts. I ignored this and continued. “As this was long advertised in the paper as the first time the necklace was to make a pubic appearance, naturally there were multiple interested parties, but only one with the real opportunity. You see, one simply doesn't steal a necklace like the Green Destiny. It's unique and famous. You can't go to your local fence or pawn shop to unload it. You can't wear it around town. You need someone with connections who can give you fair market value and who can unload it on a less-local market where it won't be immediately recognized, preferably something overseas.”
 
 I watched Reggie’s eyes light up. I watched Luk See's roll back into his head.
 
@@ -54,7 +58,7 @@ Another collective gasp rose from the audience. It felt half-hearted compared to
 
 Dunkelziffer looked at me from the corner of the room. “Except, Herr Detective, I believe we established that I had no knowledge that the necklace in question existed until a half-hour ago when I realized it was an unknown hindrance to my life's work to break the bonds of death.”
 
-At this point, I was disgruntled enough to call foul. “Wait a minute, Doctor. You expect me to believe that you would go to such great lengths to resurrect your deceased dog, learn of the artifact that is disrupting your experiments, and had every opportunity to form a conspiracy with the one hotel employee with the complete lack of scruples to steal them for you, yet you remain completely innocent?” 
+At this point, I was disgruntled enough to call foul. “Wait a minute, Doctor. You expect me to believe that you would go to such great lengths to resurrect your deceased dog, learn of the artifact that is disrupting your experiments, and had every opportunity to form a conspiracy with the one hotel employee with the complete lack of scruples to steal them for you, yet you remain completely innocent?”
 
 “I do. I’ve have never met the detective.”
 
